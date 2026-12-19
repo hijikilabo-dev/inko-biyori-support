@@ -5,3 +5,5 @@ App Store版「ことり日和」のサポート・プライバシーポリシ�
 - 元の文章はアプリのリポジトリ（非公開）の `support.html`・`privacy.html`・`tokushoho.html`・`legal.css`・`icon-inko-192.png` です。文章を直すときはアプリ側を直してから、ここへコピーします。
 - コピーするとき、ページ下の「アプリを開く」は「トップ」に置き換えます（このサイトにはアプリ本体がないため）。
 - `index.html` はこのサイト専用のトップページです。
+
+英語版は `support-en.html`・`privacy-en.html`。アプリ側を正本としてコピーし、「Open app」を「Home」に置き換えます。
