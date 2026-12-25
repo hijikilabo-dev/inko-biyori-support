@@ -79,6 +79,12 @@ header.cover{background:var(--leaf);position:relative;overflow:hidden}
 @media(min-width:800px){.cover .say{padding-top:9vh}.cover h1{font-size:min(8.6vw,112px)}.cover .stage{position:absolute;inset:0;overflow:hidden}.cover .stage img{width:min(66vw,130vh);left:46vw;top:12vh}.cover .foot2{margin-top:auto}}
 @page cover{margin:0}
 @media print{header.cover{page:cover;height:296mm;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}.cover .in{padding-left:16mm!important;padding-right:16mm!important;max-width:none}.cover .bar{padding-top:14mm}.cover .say{padding-top:16mm}.cover h1{font-size:84pt}.cover .stage{position:relative;inset:auto}.cover .stage img{width:300mm;left:-12mm;top:-18mm}.cover .go{padding-bottom:10mm}.wait{break-before:auto}.birds.line{margin-bottom:8mm;grid-template-columns:repeat(10,1fr)}#custom .opener img{width:52mm;right:-12mm;bottom:-22mm}.end{padding:12mm 10mm 8mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}.end .sulk{position:absolute;right:8mm;top:6mm;width:42mm;margin:0}}
+
+/* 本文の地：表紙の緑をうすくした色。写真と表は明るいまま、帯は地より一段濃く */
+:root{--bg:#f1f5ea;--soft:#e0e9d6;--line:#c8d4c0;--card:#fdfef9;--sub:#4f5f55}
+#custom .opener,.end{background:#d8e4cb}
+@page{background:#f1f5ea}
+@media print{html,body{background:var(--bg);-webkit-print-color-adjust:exact;print-color-adjust:exact}th,td{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style></head><body>
 <header class="cover"><div class="in bar"><span class="brand"><i aria-hidden="true">h<em>:</em></i><span>ひじきLABO<small>HIJIKI LABO</small></span></span><span class="v">試作版 1.0(14)<br>2026年12月</span></div>
 <div class="in say"><p class="kind">ことり日和。 使用説明書</p><h1><span>読まないで</span><span>ください。</span></h1><p class="soft">はじめのうちは。</p></div>
